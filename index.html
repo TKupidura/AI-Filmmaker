@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Film Academy · prywatny kurs filmowy</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="course-a.js"></script><script defer src="course-b.js"></script><script defer src="course-c.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<div class="shell">
+<aside id="sidebar"><a class="brand" href="#home"><span class="mark">▶</span><span>AI FILM<br><b>ACADEMY</b></span></a><p class="eyebrow">TWOJE STUDIO NAUKI</p>
+<nav id="nav" aria-label="Główna nawigacja"><a href="#home">◈ &nbsp; Pulpit</a><a href="#course">▤ &nbsp; Kurs</a><a href="#lab">◉ &nbsp; Symulatory</a><a href="#studio">✧ &nbsp; Studio kreatywne</a><a href="#projects">▣ &nbsp; Projekty</a><a href="#library">▧ &nbsp; Biblioteka</a><a href="#budget">◫ &nbsp; Budżet</a></nav>
+<div class="sideprogress"><div class="split"><span>Postęp kursu</span><strong id="percent">0%</strong></div><div class="bar"><span id="bar"></span></div><small id="count"></small></div>
+<div class="split"><button id="backup" class="quiet">Eksport danych</button><button id="restore" class="quiet">Import</button><input id="importfile" type="file" accept=".json,application/json" hidden></div>
+<p class="muted small">Dane zapisują się w tej przeglądarce. Nie wysyłamy ich na serwer.</p></aside>
+<div class="workspace"><header class="top"><button id="menu" aria-label="Menu" class="quiet">☰</button><span class="muted">STUDIO / <span id="where">PULPIT</span></span><span class="topright">WERSJA 1.0 <span class="dot"></span> TRYB LOKALNY</span></header>
+<main id="main" tabindex="-1"><p>Wczytywanie kursu…</p></main><footer>AI FILM ACADEMY · Nauka przez zrozumienie, obraz i praktykę.</footer></div>
+</div><div id="toast" role="status" aria-live="polite"></div><noscript>Włącz JavaScript, aby korzystać z platformy.</noscript>
+</body></html>
